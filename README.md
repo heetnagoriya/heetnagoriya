@@ -15,11 +15,11 @@ Previously a Software Engineering Intern at [Digipie Technologies LLP](https://d
 
 #### Tech stack
 
-- **Languages:** Java, Python, TypeScript, JavaScript, SQL
-- **Backend:** Spring Boot, AWS Lambda, REST APIs, Server-Sent Events (SSE), JWT Auth
+- **Languages:** Java, Python, TypeScript, JavaScript, SQL, PHP
+- **Backend:** Spring Boot, Laravel, AWS Lambda, REST APIs, Server-Sent Events (SSE), JWT Auth
 - **Cloud & DevOps:** AWS (Lambda, DynamoDB, API Gateway, EventBridge, S3, CloudWatch, SAM), Docker, Serverless Framework, GitHub Actions
 - **AI / ML:** Gemini API, LangChain, ReAct tool-calling agents, TensorFlow / OpenCV
-- **Frontend:** React, Next.js, Vite, Tailwind CSS
+- **Frontend:** HTML, CSS, React, Next.js, Vite, Tailwind CSS
 
 #### Links
 
