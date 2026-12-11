@@ -1,44 +1,26 @@
-✨ Hi, I'm Heet Nagoriya 👋
+### Hi, I'm Heet Nagoriya
 
-🚀 Backend & Cloud Developer | AI Explorer
+Final-year B.Tech IT student at G H Patel College of Engineering & Technology (CVM University, 2027). I build backend services, AWS serverless architectures, and tool-calling LLM agents.
 
-I’m a 5th-semester Information Technology student passionate about building scalable backend systems, cloud-native applications, and AI-powered platforms.
-I specialize in creating end-to-end industry-grade solutions — combining AWS, Docker, Kubernetes, CI/CD, and AI/ML to deliver production-ready architectures.
+Previously a Software Engineering Intern at [Digipie Technologies LLP](https://digipie.net/) (May – Jun 2026), where I built **ACRA**, an event-driven Python/AWS remediation backend for diagnosing EC2, S3, and SQS incidents.
 
-🛠️ Tech Stack
+#### Featured projects
 
-Languages: C, C++, Java, Python, TypeScript (basic)
-Backend: Java Spring Boot, Python (FastAPI / Flask), Node.js (basic)
-Databases: DynamoDB, MySQL, MongoDB, MariaDB
-Cloud & DevOps: AWS (Lambda, API Gateway, S3, EKS, DynamoDB), Docker, Kubernetes, GitHub Actions (CI/CD)
-Frontend (for integration): React + TypeScript, Tailwind CSS
-AI/ML: OpenAI API, AWS Bedrock (GenAI integration)
+| Project | What it does | Stack |
+|---|---|---|
+| [C.A.F.E.](https://github.com/heetnagoriya/agentic-ai-food-delivery) | Conversational food-ordering agent with a custom ReAct loop, 17 backend tools, SSE generative UI, and Stripe checkout | Java, Spring Boot, React, DynamoDB, AWS SAM, Gemini |
+| [ACRA](https://github.com/heetnagoriya/ACRA) | Event-driven AWS Lambda agent that diagnoses CloudWatch alerts, predicts CPU saturation, and runs guarded remediations | Python, LangChain, boto3, Serverless, Next.js |
+| [ConvinceAI](https://github.com/heetnagoriya/convinceai) | Four-service Spring Boot e-commerce system that recommends in-stock substitutes with Gemini-generated explanations | Java, Spring Boot, Docker, DynamoDB, React, TypeScript |
+| [Criminal Records Management System](https://github.com/heetnagoriya/Criminal-Records-Management-System) | Serverless FIR recording and cross-region lookup by Aadhar, PAN, and Driving License using DynamoDB GSIs | Python, AWS Lambda, API Gateway, DynamoDB |
 
-📌 Highlight Projects
+#### Tech stack
 
-🔹 ConvinceAI –
-AI-powered e-commerce substitution & persuasion platform
-Built with Spring Boot microservices, React frontend, and AWS EKS
-Integrates Generative AI for smart product substitution & persuasive recommendations
-Full cloud-native architecture with Docker, Kubernetes, and CI/CD
+- **Languages:** Java, Python, TypeScript, JavaScript, SQL
+- **Backend:** Spring Boot, AWS Lambda, REST APIs, Server-Sent Events (SSE), JWT Auth
+- **Cloud & DevOps:** AWS (Lambda, DynamoDB, API Gateway, EventBridge, S3, CloudWatch, SAM), Docker, Serverless Framework, GitHub Actions
+- **AI / ML:** Gemini API, LangChain, ReAct tool-calling agents, TensorFlow / OpenCV
+- **Frontend:** React, Next.js, Vite, Tailwind CSS
 
-🔹 Criminal Records Management System
-Tech: React + AWS Lambda + DynamoDB + API Gateway
-Features: Search Records, Add FIR, Login/Logout
-Focus on serverless backend design
+#### Links
 
-🔹 Real-Time YouTube Subscriber Counter
-Tech: Custom JavaScript frontend + AWS Lambda backend using YouTube Data API
-Hosted on AWS S3 as a static web app
-
-🌱 Currently Learning
-
-Advanced Kubernetes (EKS) & Microservices Architecture
-Cloud-native AI integrations for real-world production systems
-Industry practices like CI/CD pipelines, monitoring, and GitHub workflow automation
-
-📫 Connect with Me
-💼 LinkedIn: https://www.linkedin.com/in/heetnagoriya
-📧 Email: heetnagoriya@gmail.com
-
-⚡ “I don’t just build projects, I build them the industry way — scalable, production-ready, and cloud-native.”
+[LinkedIn](https://www.linkedin.com/in/heetnagoriya) · [heetnagoriya@gmail.com](mailto:heetnagoriya@gmail.com)
